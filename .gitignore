@@ -226,3 +226,13 @@ benchmarks/KoMT-Bench/
 
 # 위의 build/ 규칙은 파이썬 패키징용. v3, v4 데이터 중간 결과 폴더는 올린다
 !prompt-optimizer-v*/data/build/
+
+# v4 데모 앱 (로컬 실행용, 배포하지 않음)
+prompt-optimizer-v4/app/
+prompt-optimizer-v4/start.bat
+prompt-optimizer-v4/stop.bat
+prompt-optimizer-v4/outputs/
+unsloth_compiled_cache/
+
+# 시연 앱 (로컬 실행용, 배포하지 않음)
+demo/
